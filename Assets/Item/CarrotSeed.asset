@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d39527864d7d51345ad21b975f16f3b8, type: 3}
+  m_Name: CarrotSeed
+  m_EditorClassIdentifier: 
+  Tile: {fileID: 0}
+  type: 2
+  price: 150
+  actionType: 2
+  range: {x: 5, y: 4}
+  stackable: 1
+  image: {fileID: 2580307749077769709, guid: bb58a91da3c365747bd10d6aa081bf23, type: 3}

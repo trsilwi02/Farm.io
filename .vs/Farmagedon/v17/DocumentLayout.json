@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\playerfarmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\playerfarmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|d:\\unityproject\\gamenongtrai\\farmagedon\\assets\\scipts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Audio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scipts\\Audio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\inventorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\inventoryslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\inventoryslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\demoscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\demoscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\addslottobackpack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\addslottobackpack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\selectbuilding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\selectbuilding.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\builder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\builder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|D:\\UnityProject\\GameNongTrai\\Farmagedon\\assets\\scipts\\dayandnightmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C93A89D0-8FB6-F08A-2088-BF4FC5DC8435}|Assembly-CSharp.csproj|solutionrelative:assets\\scipts\\dayandnightmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Audio.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Audio.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\Audio.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Audio.cs",
+              "RelativeToolTip": "Assets\\Scipts\\Audio.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwCYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T14:29:21.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Menu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\Menu.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Menu.cs",
+              "RelativeToolTip": "Assets\\Scipts\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T13:05:47.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Shop.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Shop.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\Shop.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Shop.cs",
+              "RelativeToolTip": "Assets\\Scipts\\Shop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T15:18:46.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddSlotToBackpack.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\AddSlotToBackpack.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\AddSlotToBackpack.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\AddSlotToBackpack.cs",
+              "RelativeToolTip": "Assets\\Scipts\\AddSlotToBackpack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-12T14:04:32.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SelectBuilding.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\SelectBuilding.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\SelectBuilding.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\SelectBuilding.cs",
+              "RelativeToolTip": "Assets\\Scipts\\SelectBuilding.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T14:29:10.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Builder.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Builder.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\Builder.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Builder.cs",
+              "RelativeToolTip": "Assets\\Scipts\\Builder.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwDkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T14:28:28.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DemoScript.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\DemoScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\DemoScript.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\DemoScript.cs",
+              "RelativeToolTip": "Assets\\Scipts\\DemoScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-04T12:10:21.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventoryManager.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\InventoryManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\InventoryManager.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\InventoryManager.cs",
+              "RelativeToolTip": "Assets\\Scipts\\InventoryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T15:54:12.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Item.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\Item.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\Item.cs",
+              "RelativeToolTip": "Assets\\Scipts\\Item.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-03T14:55:34.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InventorySlot.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\InventorySlot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\InventorySlot.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\InventorySlot.cs",
+              "RelativeToolTip": "Assets\\Scipts\\InventorySlot.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T03:37:30.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InventoryItem.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\InventoryItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\InventoryItem.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\InventoryItem.cs",
+              "RelativeToolTip": "Assets\\Scipts\\InventoryItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-02T03:37:08.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerFarmController.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\PlayerFarmController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\PlayerFarmController.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\PlayerFarmController.cs",
+              "RelativeToolTip": "Assets\\Scipts\\PlayerFarmController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAgwGYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-14T08:40:36.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DayAndNightManager.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\DayAndNightManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\DayAndNightManager.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\DayAndNightManager.cs",
+              "RelativeToolTip": "Assets\\Scipts\\DayAndNightManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T10:24:36.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PLayerController.cs",
+              "DocumentMoniker": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\PLayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scipts\\PLayerController.cs",
+              "ToolTip": "D:\\UnityProject\\GameNongTrai\\Farmagedon\\Assets\\Scipts\\PLayerController.cs",
+              "RelativeToolTip": "Assets\\Scipts\\PLayerController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-12T11:20:52.819Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
